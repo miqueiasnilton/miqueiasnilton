@@ -26,13 +26,13 @@
 </br>
 </br>
 
-📫 Você pode falar comigo pelo [Instagram](https://www.instagram.com/miqueias.nilton), [Linkedin](www.linkedin.com/in/miqueiasnilton) ou pelo [Twitter](https://twitter.com/Miqueias_Nilton) e pode conhecer meus projetos já desenvolvidos, que estão disponíveis aqui nos repositórios. =)
+📫 Você pode falar comigo pelo [Instagram](https://www.instagram.com/miqueias.nilton), [Linkedin](https://www.linkedin.com/in/miqueiasnilton) ou pelo [Twitter](https://twitter.com/Miqueias_Nilton) e pode conhecer meus projetos já desenvolvidos, que estão disponíveis aqui nos repositórios. =)
 
 </br>
 
 <a href="https://www.instagram.com/miqueias.nilton" target="_blank"><img align="left" alt="Instagram" width="22px" src="https://github.com/Aakarsh-B/trying-repos/blob/master/insta.svg" />
 <a href="https://twitter.com/Miqueias_Nilton" target="_blank"><img align="left" alt="Twitter" width="22px" src="https://github.com/Aakarsh-B/trying-repos/blob/master/twitter.svg" />
-<a href="www.linkedin.com/in/miqueiasnilton" target="_blank"><img align="left" alt="LinkedIn" width="22px" src="https://github.com/Aakarsh-B/trying-repos/blob/master/linkedin.svg" />
+<a href="https://www.linkedin.com/in/miqueiasnilton" target="_blank"><img align="left" alt="LinkedIn" width="22px" src="https://github.com/Aakarsh-B/trying-repos/blob/master/linkedin.svg" />
 
 
 
